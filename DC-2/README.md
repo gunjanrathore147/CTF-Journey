@@ -24,7 +24,7 @@ DC-2 is the first VulnHub machine which I finished from start to end. This chall
 - Linux Terminal
 
 ## My Learning Journey
-Completing DC-2 wasn't just about getting the final flag.
+When I started DC-2, I honestly thought solving the machine would be the hardest part. Surprisingly, the journey started much earlier. I spent a lot of time fixing my lab environment, figuring out networking issues, and understanding why my Kali machine wasn't behaving the way I expected. Looking back, those problems taught me almost as much as the machine itself.
 The journey actually began before the machine itself.
 I spent time setting up my virtual lab, troubleshooting networking issues, understanding how the attacker and target machines communicated, and making sure everything worked correctly before I could even begin enumeration.
 Once the environment was ready, I approached the machine step by step instead of rushing toward exploitation.
@@ -34,7 +34,7 @@ There were several moments where I felt stuck, but each roadblock pushed me to r
 By the end of the machine, I wasn't just happy because I reached root access—I was happy because I understood much more than I did when I started.
 
 ## Key Takeaways
-- Enumeration is often the most important phase.
+- One lesson that really stayed with me is that rushing never helped. Every time I slowed down and paid attention to the information I already had, I ended up finding the next clue.
 - Small hints can completely change your approach.
 - Patience is more valuable than rushing.
 - Every mistake teaches something useful.
